@@ -1,0 +1,600 @@
+nohup: 忽略输入
+💾 [数据库] 初始化完成
+🚀 系统启动，立即执行一次...
+
+⏰ 开始执行任务: 2025-12-11 09:33:47
+🕷️ [爬虫] 启动浏览器...
+🔧 [配置] 正在加载驱动: /usr/local/bin/chromedriver
+🔗 [爬虫] 访问: https://gt.jwell56.com/home
+✅ 页面核心元素已加载
+
+--- [爬虫] 正在处理：热轧 (ID: 1) ---
+   -> 抓取: 西南热轧 = 3295
+   -> 抓取: 成都 = 3250
+   -> 抓取: 重庆 = 3300
+   -> 抓取: 昆明 = 3380
+   -> 抓取: 贵阳 = 3220
+✅ 保存完毕: steel_data_json/热轧_数据.json
+
+--- [爬虫] 正在处理：冷轧 (ID: 2) ---
+   -> 抓取: 西南冷轧 = 3810
+   -> 抓取: 成都 = 3810
+   -> 抓取: 重庆 = 3800
+   -> 抓取: 昆明 = 3900
+   -> 抓取: 贵阳 = 3870
+✅ 保存完毕: steel_data_json/冷轧_数据.json
+
+--- [爬虫] 正在处理：废钢 (ID: 181) ---
+   -> 抓取: 成都 = 1890
+   -> 抓取: 重庆 = 1920
+   -> 抓取: 昆明 = 1975
+   -> 抓取: 贵阳 = 1935
+✅ 保存完毕: steel_data_json/废钢_数据.json
+🏁 爬虫结束
+💾 [数据库] 正在归档今日真实数据...
+✅ [数据库] 今日数据归档完成，新增 0 条。
+
+📊 [绘图] 正在生成趋势图...
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+/opt/steel_crawler/spider.py:275: UserWarning: Glyph 28909 (\N{CJK UNIFIED IDEOGRAPH-70ED}) missing from font(s) DejaVu Sans.
+  plt.tight_layout()
+/opt/steel_crawler/spider.py:275: UserWarning: Glyph 36711 (\N{CJK UNIFIED IDEOGRAPH-8F67}) missing from font(s) DejaVu Sans.
+  plt.tight_layout()
+/opt/steel_crawler/spider.py:275: UserWarning: Glyph 36817 (\N{CJK UNIFIED IDEOGRAPH-8FD1}) missing from font(s) DejaVu Sans.
+  plt.tight_layout()
+/opt/steel_crawler/spider.py:275: UserWarning: Glyph 26085 (\N{CJK UNIFIED IDEOGRAPH-65E5}) missing from font(s) DejaVu Sans.
+  plt.tight_layout()
+/opt/steel_crawler/spider.py:275: UserWarning: Glyph 20215 (\N{CJK UNIFIED IDEOGRAPH-4EF7}) missing from font(s) DejaVu Sans.
+  plt.tight_layout()
+/opt/steel_crawler/spider.py:275: UserWarning: Glyph 26684 (\N{CJK UNIFIED IDEOGRAPH-683C}) missing from font(s) DejaVu Sans.
+  plt.tight_layout()
+/opt/steel_crawler/spider.py:275: UserWarning: Glyph 36208 (\N{CJK UNIFIED IDEOGRAPH-8D70}) missing from font(s) DejaVu Sans.
+  plt.tight_layout()
+/opt/steel_crawler/spider.py:275: UserWarning: Glyph 21183 (\N{CJK UNIFIED IDEOGRAPH-52BF}) missing from font(s) DejaVu Sans.
+  plt.tight_layout()
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+/opt/steel_crawler/spider.py:275: UserWarning: Glyph 25104 (\N{CJK UNIFIED IDEOGRAPH-6210}) missing from font(s) DejaVu Sans.
+  plt.tight_layout()
+/opt/steel_crawler/spider.py:275: UserWarning: Glyph 37117 (\N{CJK UNIFIED IDEOGRAPH-90FD}) missing from font(s) DejaVu Sans.
+  plt.tight_layout()
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+/opt/steel_crawler/spider.py:275: UserWarning: Glyph 26118 (\N{CJK UNIFIED IDEOGRAPH-6606}) missing from font(s) DejaVu Sans.
+  plt.tight_layout()
+/opt/steel_crawler/spider.py:275: UserWarning: Glyph 26126 (\N{CJK UNIFIED IDEOGRAPH-660E}) missing from font(s) DejaVu Sans.
+  plt.tight_layout()
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+/opt/steel_crawler/spider.py:275: UserWarning: Glyph 35199 (\N{CJK UNIFIED IDEOGRAPH-897F}) missing from font(s) DejaVu Sans.
+  plt.tight_layout()
+/opt/steel_crawler/spider.py:275: UserWarning: Glyph 21335 (\N{CJK UNIFIED IDEOGRAPH-5357}) missing from font(s) DejaVu Sans.
+  plt.tight_layout()
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+/opt/steel_crawler/spider.py:275: UserWarning: Glyph 36149 (\N{CJK UNIFIED IDEOGRAPH-8D35}) missing from font(s) DejaVu Sans.
+  plt.tight_layout()
+/opt/steel_crawler/spider.py:275: UserWarning: Glyph 38451 (\N{CJK UNIFIED IDEOGRAPH-9633}) missing from font(s) DejaVu Sans.
+  plt.tight_layout()
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+/opt/steel_crawler/spider.py:275: UserWarning: Glyph 37325 (\N{CJK UNIFIED IDEOGRAPH-91CD}) missing from font(s) DejaVu Sans.
+  plt.tight_layout()
+/opt/steel_crawler/spider.py:275: UserWarning: Glyph 24198 (\N{CJK UNIFIED IDEOGRAPH-5E86}) missing from font(s) DejaVu Sans.
+  plt.tight_layout()
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+/opt/steel_crawler/spider.py:277: UserWarning: Glyph 28909 (\N{CJK UNIFIED IDEOGRAPH-70ED}) missing from font(s) DejaVu Sans.
+  plt.savefig(img_name)
+/opt/steel_crawler/spider.py:277: UserWarning: Glyph 36711 (\N{CJK UNIFIED IDEOGRAPH-8F67}) missing from font(s) DejaVu Sans.
+  plt.savefig(img_name)
+/opt/steel_crawler/spider.py:277: UserWarning: Glyph 36817 (\N{CJK UNIFIED IDEOGRAPH-8FD1}) missing from font(s) DejaVu Sans.
+  plt.savefig(img_name)
+/opt/steel_crawler/spider.py:277: UserWarning: Glyph 26085 (\N{CJK UNIFIED IDEOGRAPH-65E5}) missing from font(s) DejaVu Sans.
+  plt.savefig(img_name)
+/opt/steel_crawler/spider.py:277: UserWarning: Glyph 20215 (\N{CJK UNIFIED IDEOGRAPH-4EF7}) missing from font(s) DejaVu Sans.
+  plt.savefig(img_name)
+/opt/steel_crawler/spider.py:277: UserWarning: Glyph 26684 (\N{CJK UNIFIED IDEOGRAPH-683C}) missing from font(s) DejaVu Sans.
+  plt.savefig(img_name)
+/opt/steel_crawler/spider.py:277: UserWarning: Glyph 36208 (\N{CJK UNIFIED IDEOGRAPH-8D70}) missing from font(s) DejaVu Sans.
+  plt.savefig(img_name)
+/opt/steel_crawler/spider.py:277: UserWarning: Glyph 21183 (\N{CJK UNIFIED IDEOGRAPH-52BF}) missing from font(s) DejaVu Sans.
+  plt.savefig(img_name)
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+/opt/steel_crawler/spider.py:277: UserWarning: Glyph 25104 (\N{CJK UNIFIED IDEOGRAPH-6210}) missing from font(s) DejaVu Sans.
+  plt.savefig(img_name)
+/opt/steel_crawler/spider.py:277: UserWarning: Glyph 37117 (\N{CJK UNIFIED IDEOGRAPH-90FD}) missing from font(s) DejaVu Sans.
+  plt.savefig(img_name)
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+/opt/steel_crawler/spider.py:277: UserWarning: Glyph 26118 (\N{CJK UNIFIED IDEOGRAPH-6606}) missing from font(s) DejaVu Sans.
+  plt.savefig(img_name)
+/opt/steel_crawler/spider.py:277: UserWarning: Glyph 26126 (\N{CJK UNIFIED IDEOGRAPH-660E}) missing from font(s) DejaVu Sans.
+  plt.savefig(img_name)
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+/opt/steel_crawler/spider.py:277: UserWarning: Glyph 35199 (\N{CJK UNIFIED IDEOGRAPH-897F}) missing from font(s) DejaVu Sans.
+  plt.savefig(img_name)
+/opt/steel_crawler/spider.py:277: UserWarning: Glyph 21335 (\N{CJK UNIFIED IDEOGRAPH-5357}) missing from font(s) DejaVu Sans.
+  plt.savefig(img_name)
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+/opt/steel_crawler/spider.py:277: UserWarning: Glyph 36149 (\N{CJK UNIFIED IDEOGRAPH-8D35}) missing from font(s) DejaVu Sans.
+  plt.savefig(img_name)
+/opt/steel_crawler/spider.py:277: UserWarning: Glyph 38451 (\N{CJK UNIFIED IDEOGRAPH-9633}) missing from font(s) DejaVu Sans.
+  plt.savefig(img_name)
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+/opt/steel_crawler/spider.py:277: UserWarning: Glyph 37325 (\N{CJK UNIFIED IDEOGRAPH-91CD}) missing from font(s) DejaVu Sans.
+  plt.savefig(img_name)
+/opt/steel_crawler/spider.py:277: UserWarning: Glyph 24198 (\N{CJK UNIFIED IDEOGRAPH-5E86}) missing from font(s) DejaVu Sans.
+  plt.savefig(img_name)
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+✅ 图表已生成: steel_data_json/热轧_趋势图.png
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+/opt/steel_crawler/spider.py:275: UserWarning: Glyph 20919 (\N{CJK UNIFIED IDEOGRAPH-51B7}) missing from font(s) DejaVu Sans.
+  plt.tight_layout()
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+/opt/steel_crawler/spider.py:277: UserWarning: Glyph 20919 (\N{CJK UNIFIED IDEOGRAPH-51B7}) missing from font(s) DejaVu Sans.
+  plt.savefig(img_name)
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+✅ 图表已生成: steel_data_json/冷轧_趋势图.png
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+/opt/steel_crawler/spider.py:275: UserWarning: Glyph 24223 (\N{CJK UNIFIED IDEOGRAPH-5E9F}) missing from font(s) DejaVu Sans.
+  plt.tight_layout()
+/opt/steel_crawler/spider.py:275: UserWarning: Glyph 38050 (\N{CJK UNIFIED IDEOGRAPH-94A2}) missing from font(s) DejaVu Sans.
+  plt.tight_layout()
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+/opt/steel_crawler/spider.py:277: UserWarning: Glyph 24223 (\N{CJK UNIFIED IDEOGRAPH-5E9F}) missing from font(s) DejaVu Sans.
+  plt.savefig(img_name)
+/opt/steel_crawler/spider.py:277: UserWarning: Glyph 38050 (\N{CJK UNIFIED IDEOGRAPH-94A2}) missing from font(s) DejaVu Sans.
+  plt.savefig(img_name)
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+findfont: Generic family 'sans-serif' not found because none of the following families were found: SimHei, Noto Sans CJK SC, Source Han Sans SC, sans-serif
+✅ 图表已生成: steel_data_json/废钢_趋势图.png
+💤 本次任务结束，等待下一次...
